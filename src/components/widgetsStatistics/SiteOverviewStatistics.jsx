@@ -10,7 +10,7 @@ const SiteOverviewStatistics = () => {
         <>
             {
                 crmStatisticsData.map(({ id, completed_number, progress, progress_info, title, total_number, icon }) => (
-                    <div key={id} className="col-xxl-3 col-md-6">
+                    <div key={id} className="col-xxl-3 col-md-4">
                         <div className="card stretch stretch-full short-info-card">
                             <div className="card-body">
                                 <div className="d-flex align-items-start justify-content-between mb-4">

@@ -166,19 +166,7 @@ const Header = () => {
                     </div>
                     {/* <!--! [End] nxl-lavel-mega-menu-toggle !-->
                     <!--! [Start] nxl-lavel-mega-menu !--> */}
-                    <div className="nxl-drp-link nxl-lavel-mega-menu">
-                        <div className="nxl-lavel-mega-menu-toggle d-flex d-lg-none">
-                            <a href="#" onClick={(e) => {e.preventDefault(), setOpenMegaMenu(false)}} id="nxl-lavel-mega-menu-hide">
-                                <i className="me-2"><FiArrowLeft /></i>
-                                <span>Back</span>
-                            </a>
-                        </div>
-                        {/* <!--! [Start] nxl-lavel-mega-menu-wrapper !--> */}
-                        <div className="nxl-lavel-mega-menu-wrapper d-flex gap-3">
-                            <HeaderDropDownModal />
-                            <MegaMenu />
-                        </div>
-                    </div>
+                 
                 </div>
                 {/* <!--! [End] Header Left !-->
                 <!--! [Start] Header Right !--> */}
